@@ -1,0 +1,18 @@
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Build Output
+cmake-build-debug/
+bin/
+obj/
+x64/
+*.exe
+*.dll
+*.iobj
+*.ipdb
+*.pdb
+
+# Keep freeglut as it is a project dependency
+!freeglut/**
